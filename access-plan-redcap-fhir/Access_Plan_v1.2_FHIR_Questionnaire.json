@@ -2,7 +2,7 @@
   "resourceType": "Questionnaire",
   "id": "research-visit-access-plan",
   "url": "https://dbbun.com/fhir/Questionnaire/research-visit-access-plan",
-  "version": "1.1",
+  "version": "1.2",
   "name": "ResearchVisitAccessPlan",
   "title": "Research Visit Access Plan",
   "status": "draft",
@@ -10,10 +10,10 @@
   "subjectType": [
     "Patient"
   ],
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "text": {
     "status": "generated",
-    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Research Visit Access Plan, v1.1</b> (DBbun LLC, CC BY 4.0).</p><p>Research Visit Access Plan, v1.1. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional.</p><p>Sections: Contact, Time, Length, Remote, Travel, Route, Reading, Rest, Environment, Companion, Tests, After, Weather, Changes, Results, Other, Agreement.</p></div>"
+    "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p><b>Research Visit Access Plan, v1.2</b> (DBbun LLC, CC BY 4.0).</p><p>Research Visit Access Plan, v1.2. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional.</p><p>Sections: Contact, Time, Length, Remote, Travel, Route, Reading, Rest, Environment, Companion, Tests, After, Weather, Changes, Results, Other, Agreement.</p></div>"
   },
   "publisher": "DBbun LLC",
   "contact": [
@@ -27,14 +27,14 @@
       ]
     }
   ],
-  "description": "Research Visit Access Plan, v1.1. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional. Staff: plan the visit from this page. If something here can't be offered, tell the participant before the visit, not on the day. AI disclosure: converted from the one-page template with Claude (model claude-opus-5-5, Anthropic) and reviewed by the author. Not reviewed or endorsed by NIH. DBbun LLC. License: CC BY 4.0.",
+  "description": "Research Visit Access Plan, v1.2. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional. Staff: plan the visit from this page. If something here can't be offered, tell the participant before the visit, not on the day. AI disclosure: converted from the one-page template with Claude (model claude-opus-5-5, Anthropic) and reviewed by the author. Not reviewed or endorsed by NIH. DBbun LLC. License: CC BY 4.0.",
   "purpose": "Record what a research participant needs to take part (contact, timing, travel, route, rest, reading, recovery after tests), so study staff can plan each visit. Companion to the Energy-Aware Research Visits protocol.",
   "copyright": "CC BY 4.0, DBbun LLC",
   "item": [
     {
       "linkId": "intro",
       "type": "display",
-      "text": "Research Visit Access Plan, v1.1. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional."
+      "text": "Research Visit Access Plan, v1.2. Filled in together with the participant at enrollment, kept with the study file, and read by staff before every contact. The participant can change it at any time. Only record what the participant chooses to share; no diagnosis or medical details are needed. Every question is optional."
     },
     {
       "linkId": "contact",
@@ -226,6 +226,9 @@
             },
             {
               "valueString": "Noise"
+            },
+            {
+              "valueString": "Bridges, tunnels or highways (if driving)"
             }
           ],
           "repeats": true,

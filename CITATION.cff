@@ -16,7 +16,7 @@ authors:
 repository-code: "https://github.com/DBbun/energy-aware-research-visits"
 url: "https://github.com/DBbun/energy-aware-research-visits"
 license: CC-BY-4.0
-version: "1.1.0"
+version: "1.2.0"
 date-released: "2026-12-03"
 keywords:
   - disability
@@ -31,4 +31,4 @@ abstract: >-
   a one-page access plan (also as a REDCap data dictionary and a FHIR R4 Questionnaire),
   the measured energy cost of routes to three Boston hospitals, an example arrival guide,
   and a keyword screen of what registered ClinicalTrials.gov studies ask of participants,
-  with hand-checked samples.
+  with samples read in full.
