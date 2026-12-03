@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use the visit protocol, the access plan or the participant-burden screen, please cite them as below."
+title: "Energy-Aware Research Visits: a visit protocol, a one-page access plan and a participant-burden screen of registered studies"
+type: software
+authors:
+  - family-names: Kartoun
+    given-names: Uri
+    orcid: "https://orcid.org/0000-0003-0988-8037"
+    affiliation: "DBbun LLC"
+    email: uri.kartoun@dbbun.com
+  - name: "DBbun LLC"
+    city: Cambridge
+    region: MA
+    country: US
+    website: "https://dbbun.com"
+repository-code: "https://github.com/DBbun/energy-aware-research-visits"
+url: "https://github.com/DBbun/energy-aware-research-visits"
+license: CC-BY-4.0
+version: "1.1.0"
+date-released: "2026-12-03"
+keywords:
+  - disability
+  - energy-limiting illness
+  - ME/CFS
+  - Long COVID
+  - clinical research
+  - research participation
+  - participant burden
+abstract: >-
+  Drafts for study teams: a protocol for research visits when energy is the main limit,
+  a one-page access plan (also as a REDCap data dictionary and a FHIR R4 Questionnaire),
+  the measured energy cost of routes to three Boston hospitals, an example arrival guide,
+  and a keyword screen of what registered ClinicalTrials.gov studies ask of participants,
+  with hand-checked samples.
