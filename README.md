@@ -17,6 +17,10 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24873491 (this DOI always poi
 | [`MGH_Arrival_Guide_v1.pdf`](MGH_Arrival_Guide_v1.pdf) ([Word](MGH_Arrival_Guide_v1.docx)) | Example personal arrival guide for Massachusetts General Hospital: drafted by an AI tool, every fact checked against official pages and on foot |
 | [`participant-burden-screen/`](participant-burden-screen/) ([two-page summary](participant-burden-screen/Participant_Burden_Screen_Summary_2026-12.pdf)) | Code and results: what registered ClinicalTrials.gov studies ask of participants (steps from home, exercise tests, rest breaks), with samples read in full |
 
+## Changes in v1.2.3 (2026-12-07)
+
+- **Protocol 2.4:** if the participant reacts to scents, book a fragrance-free ride: no air freshener, and a driver who doesn't wear scent. Still four pages.
+
 ## Changes in v1.2.2 (2026-12-07)
 
 - **Protocol 2.3:** send forms already filled in with what the team knows from screening, records or earlier visits, so the participant only checks and corrects them. People who are very ill may not have the energy to fill in forms from the start. Still four pages.
