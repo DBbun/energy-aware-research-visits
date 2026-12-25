@@ -16,6 +16,11 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24873491 (this DOI always poi
 | [`Route_Energy_Cost_2026-11.pdf`](Route_Energy_Cost_2026-11.pdf) ([Word](Route_Energy_Cost_2026-11.docx)) | Energy cost of the route to three Boston hospitals: distance, standing time, slopes (public elevation map vs walking app), weather and noise, from walks on November 23–24, 2026 |
 | [`MGH_Arrival_Guide_v1.pdf`](MGH_Arrival_Guide_v1.pdf) ([Word](MGH_Arrival_Guide_v1.docx)) | Example personal arrival guide for Massachusetts General Hospital: drafted by an AI tool, every fact checked against official pages and on foot |
 | [`participant-burden-screen/`](participant-burden-screen/) ([two-page summary](participant-burden-screen/Participant_Burden_Screen_Summary_2026-12.pdf)) | Code and results: what registered ClinicalTrials.gov studies ask of participants (steps from home, exercise tests, rest breaks), with samples read in full |
+| [`find-a-way-to-take-part/`](find-a-way-to-take-part/) ([open the page](https://dbbun.github.io/energy-aware-research-visits/find-a-way-to-take-part/)) | Draft web page for people looking for a study near Boston: click a body part, say what matters to you, and see what to ask the study team. Made from 2,504 public ClinicalTrials.gov records |
+
+## Changes in v1.3.0 (2026-12-25)
+
+- **New: Find a way to take part,** a draft web page for comments. Of 2,504 studies recruiting within 10 miles of downtown Boston, a word search found 33 records that say you must be able to travel to the site or live near it, 2 that mention help with travel, and 1 that mentions a disability accommodation.
 
 ## Changes in v1.2.5 (2026-12-09)
 
@@ -54,7 +59,7 @@ Related: getting to the research site (transit stop to front desk) is covered by
 
 ## AI disclosure
 
-Drafted with Claude (claude-opus-5-5, Anthropic) and reviewed by the author. The arrival guide's first draft was made with GPT 6.2 Astra Max (OpenAI). Details are in each file.
+Drafted with Claude (claude-opus-5-5, Anthropic) and reviewed by the author. The arrival guide's first draft was made with GPT 6.2 Astra Max (OpenAI). The page "Find a way to take part" was built with Claude Opus 5.6 (claude-opus-5-6) and its drafts were reviewed by four AI tools, listed in its folder. Details are in each file.
 
 ## License
 
