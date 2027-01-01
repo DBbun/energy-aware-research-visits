@@ -18,6 +18,10 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24873491 (this DOI always poi
 | [`participant-burden-screen/`](participant-burden-screen/) ([two-page summary](participant-burden-screen/Participant_Burden_Screen_Summary_2026-12.pdf)) | Code and results: what registered ClinicalTrials.gov studies ask of participants (steps from home, exercise tests, rest breaks), with samples read in full |
 | [`find-a-way-to-take-part/`](find-a-way-to-take-part/) ([open the page](https://dbbun.github.io/energy-aware-research-visits/find-a-way-to-take-part/)) | Draft web page for people looking for a study near Boston: click a body part, say what matters to you, and see what to ask the study team. Made from 2,504 public ClinicalTrials.gov records |
 
+## Changes in v1.3.1 (2027-01-01)
+
+- **Burden screen summary (v1.1):** every file it names is now a link that downloads directly, and the two results notes are also available as one tagged PDF. Wording corrected: an AI model (Claude) read and coded the 58 sampled records; the earlier version said only "one reader". The results are unchanged.
+
 ## Changes in v1.3.0 (2026-12-25)
 
 - **New: Find a way to take part,** a draft web page for comments. Of 2,504 studies recruiting within 10 miles of downtown Boston, a word search found 33 records that say you must be able to travel to the site or live near it, 2 that mention help with travel, and 1 that mentions a disability accommodation.
