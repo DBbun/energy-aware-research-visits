@@ -14,9 +14,15 @@ Archived on Zenodo: https://doi.org/10.5281/zenodo.24873491 (this DOI always poi
 | [`Access_Plan_Template_DRAFT_v1.2.pdf`](Access_Plan_Template_DRAFT_v1.2.pdf) ([Word](Access_Plan_Template_DRAFT_v1.2.docx)) | One-page Research Visit Access Plan, filled in with each participant at enrollment; asks what the person needs, not their diagnosis |
 | [`access-plan-redcap-fhir/`](access-plan-redcap-fhir/) | The access plan v1.2 as a REDCap data dictionary and a FHIR R4 Questionnaire (FHIR is a health-data standard), so study teams can load it instead of retyping it |
 | [`Route_Energy_Cost_2026-11.pdf`](Route_Energy_Cost_2026-11.pdf) ([Word](Route_Energy_Cost_2026-11.docx)) | Energy cost of the route to three Boston hospitals: distance, standing time, slopes (public elevation map vs walking app), weather and noise, from walks on November 23–24, 2026 |
-| [`MGH_Arrival_Guide_v1.pdf`](MGH_Arrival_Guide_v1.pdf) ([Word](MGH_Arrival_Guide_v1.docx)) | Example personal arrival guide for Massachusetts General Hospital: drafted by an AI tool, every fact checked against official pages and on foot |
+| [`Personal_Arrival_Guide_Massachusetts_General_Hospital.pdf`](Personal_Arrival_Guide_Massachusetts_General_Hospital.pdf) ([Word](Personal_Arrival_Guide_Massachusetts_General_Hospital.docx)) | Example personal arrival guide for Massachusetts General Hospital: drafted by an AI tool, every fact checked against official pages and on foot |
 | [`participant-burden-screen/`](participant-burden-screen/) ([two-page summary](participant-burden-screen/Participant_Burden_Screen_Summary_2026-12.pdf)) | Code and results: what registered ClinicalTrials.gov studies ask of participants (steps from home, exercise tests, rest breaks), with samples read in full |
 | [`find-a-way-to-take-part/`](find-a-way-to-take-part/) ([open the page](https://dbbun.github.io/energy-aware-research-visits/find-a-way-to-take-part/)) | Draft web page for people looking for a study near Boston: click a body part, say what matters to you, and see what to ask the study team. Made from 2,504 public ClinicalTrials.gov records |
+
+## Changes in v1.3.2 (2027-01-02)
+
+- **Accessibility:** in the protocol, route report, arrival guide, burden screen summary and its notes, the document title is now tagged as the main heading and the sections as second-level headings, so a screen reader announces them in order.
+- **New file name:** the arrival guide is now `Personal_Arrival_Guide_Massachusetts_General_Hospital.pdf` (it was `MGH_Arrival_Guide_v1.pdf`). Its text is unchanged.
+- **Wording:** the protocol and the route report now say "waiting on platforms" for the 20 minutes spent waiting for trains.
 
 ## Changes in v1.3.1 (2027-01-01)
 
